@@ -1,4 +1,5 @@
 Last updated: 08.07.2024
+
 ## Task 1: Habitat Potential Indices
 * calls and communications 
 
@@ -14,14 +15,17 @@ Last updated: 08.07.2024
     * potential js color pack <https://v2.vuetifyjs.com/en/styles/colors/#material-colors>
 * embayment statistic tooltip/popup
   * can be similar to wq popup or wq station tooltip 
-* ecotype-grouped embayment habitat extent graphs
+* ecotype-grouped embayment habitat extent graphs (what are the ecotypes?)
+  * more data filtering
 * add benchmarks/datasets
 
 ### Subtask 2.B Expansion of Water Quality Capabilities
 * add water quality parameters
 * water quality graph dynamic filtering 
+  * filter by date range <https://www.highcharts.com/docs/stock/range-selector>
+  * add date range filter <https://stackoverflow.com/questions/22971239/adding-date-range-filter-to-highcharts-chart>
   * filter data <https://stackoverflow.com/questions/47354334/dynamically-filter-an-array-of-objects-in-vue-js>
-* add datasets
+* add datasets (user can drag & drop? or behind the scenes we add more data they give us?)
 
 ### Subtask 2.C View 1 & 2 Save Capabilities
 * enable download of visualizations (including graphs and maps)
