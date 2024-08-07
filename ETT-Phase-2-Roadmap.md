@@ -15,6 +15,8 @@ Last updated: 08.07.2024
     * potential js color pack <https://v2.vuetifyjs.com/en/styles/colors/#material-colors>
 * embayment statistic tooltip/popup
   * can be similar to wq popup or wq station tooltip 
+  * bootstrap tooltip <https://bootstrap-vue.org/docs/components/tooltip#tooltips>
+  * bootstrap popover <https://bootstrap-vue.org/docs/components/popover>
 * ecotype-grouped embayment habitat extent graphs (what are the ecotypes?)
   * more data filtering
 * add benchmarks/datasets
@@ -35,6 +37,7 @@ Last updated: 08.07.2024
   * youtube share link @ specific time <https://youtu.be/pxn0wL_uSm4?feature=shared&t=368> (start video at time = 368 seconds)
     * optional input of time to start video (normal is 0 sec)
     * only add &t=368 to overwrite the default time value, so perhaps do this with the inputted vals (habitat, embayment selected, etc) and use that in generating a new link for access
+    * could perhaps make a form with its inputs linked to the different selections, which you can then "submit" into generating a link
 
 ### Subtask 2.D Development of HTML Only Views
 * create three static HTML views
@@ -44,6 +47,7 @@ Last updated: 08.07.2024
 ### Subtask 2.E Development of View 6
 * embayment report card [pending further information]
   * drop down individual embayments
+    * bootstrap dropdown <https://bootstrap-vue.org/docs/components/dropdown>
   * all habitats
   * show habitat extent metrics & HPI scores that link to ES info
 
