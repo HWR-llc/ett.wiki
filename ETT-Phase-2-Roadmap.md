@@ -56,6 +56,7 @@ Last updated: 08.07.2024
 
 ## Task 4: Additional ETT Updates
 * incorporate Diadromous Fish into the ETT [completed]
+* probably minor edits after meeting: change colors, edit legend, fix clickability highlight
 
 ## Task 5: ETT Website Support
 * after previous tasks, offer up to 40 hours of website support
